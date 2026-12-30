@@ -10,18 +10,19 @@ materi-pelajaran/
 │   ├── style.css               # CSS bersama untuk seluruh halaman
 │   └── images/                 # Seluruh diagram & ilustrasi materi
 ├── kelas-7/
-│   ├── index.html              # Beranda Materi Kelas 7 (Bab 4 & Bab 5)
+│   ├── index.html              # Beranda Materi Kelas 7 (Bab 4 & Bab 5 — 12 materi)
 │   ├── bab-4-materi-1-*.html   # 8 halaman materi Bab 4
 │   └── bab-5-materi-1-*.html   # 4 halaman materi Bab 5
 └── kelas-8/
-    └── index.html              # Beranda Materi Kelas 8 (siap diisi)
+    ├── index.html              # Beranda Materi Kelas 8 (Bab 4 & Bab 5 — 8 materi)
+    ├── bab-4-materi-1-*.html   # 5 halaman materi Bab 4
+    └── bab-5-materi-1-*.html   # 3 halaman materi Bab 5
 ```
 
-## Cara Upload ke GitHub Pages
-1. Buka repository `materi-pelajaran` di `https://github.com/pingkipratiwi25-espero`.
-2. Klik **Add file → Upload files**, lalu tarik seluruh isi folder `materi-pelajaran/` (`index.html`, `assets/`, `kelas-7/`, `kelas-8/`, `README.md`).
-3. Klik **Commit changes**.
-4. Masuk ke menu **Settings → Pages**.
-5. Pada bagian **Build and deployment**, pilih Source: **Deploy from a branch**, Branch: **main**, Folder: **`/ (root)`**, lalu klik **Save**.
-6. Tunggu ±1–2 menit, lalu buka:
+## Cara Upload / Memperbarui di GitHub Pages
+1. Ekstrak file `materi-pelajaran-github-pages.zip`.
+2. Buka repository `materi-pelajaran` di `https://github.com/pingkipratiwi25-espero`.
+3. Klik **Add file → Upload files**, lalu tarik seluruh isi folder `materi-pelajaran/` (`index.html`, `assets/`, `kelas-7/`, `kelas-8/`, `README.md`). GitHub akan memperbarui file lama secara otomatis.
+4. Klik **Commit changes**.
+5. Tunggu ±1–2 menit, lalu buka:
    `https://pingkipratiwi25-espero.github.io/materi-pelajaran/`
